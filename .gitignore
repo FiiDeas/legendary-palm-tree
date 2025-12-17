@@ -1,4 +1,8 @@
 .DS_Store
+.vscode
+authentication.js
 node_modules
 .tmp
+notes/
+**/*-todo.md
 npm-debug.log
